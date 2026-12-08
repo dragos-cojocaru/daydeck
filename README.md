@@ -7,7 +7,7 @@ sees the group's progress on a shared board.
 **Try it: [daydeckapp.vercel.app](https://daydeckapp.vercel.app).** Open the demo challenge
 under Popular challenges, connect your Buffer account and join: your day 1 is today. The demo's
 other members are samples, so you can try the board, the chat and feedback on drafts on your own.
-The live app stays up until 8 December 2026.
+The live app stays up until 4 January 2027.
 
 Daydeck is built for [Buffer Commit](https://buffer.com/api/commit), Buffer's contest for apps
 built on the Buffer API. It is built on the Buffer API, and not affiliated with or endorsed by
