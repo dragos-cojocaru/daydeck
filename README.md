@@ -1,5 +1,12 @@
 # Daydeck
 
+[![Buffer Commit 2026: Award winner](https://img.shields.io/badge/Buffer_Commit_2026-Award_winner-FF6A1F)](https://buffer.com/resources/buffer-commit-winners-2026/)
+
+🏆 **Winner of a Buffer Commit Award**: one of 16 winners out of 154 projects in
+[Buffer Commit](https://buffer.com/api/commit), Buffer's first build contest for apps on the
+Buffer API. See it on the [winners announcement](https://buffer.com/resources/buffer-commit-winners-2026/)
+and in the [winners gallery](https://buffer.com/api/commit).
+
 **One post a day, together.** Daydeck runs posting challenges for a team, a community or a
 class. Everyone gets one prompt a day, turns it into a post in [Buffer](https://buffer.com), and
 sees the group's progress on a shared board.
@@ -9,9 +16,8 @@ under Popular challenges, connect your Buffer account and join: your day 1 is to
 other members are samples, so you can try the board, the chat and feedback on drafts on your own.
 The live app stays up until 4 January 2027.
 
-Daydeck is built for [Buffer Commit](https://buffer.com/api/commit), Buffer's contest for apps
-built on the Buffer API. It is built on the Buffer API, and not affiliated with or endorsed by
-Buffer.
+Daydeck was built for [Buffer Commit](https://buffer.com/api/commit) during its 17-day build
+window. It is built on the Buffer API, and not affiliated with or endorsed by Buffer.
 
 ## How it works
 
